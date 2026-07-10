@@ -4,7 +4,7 @@ An exploratory data analysis project on graduate employment outcomes and salary 
 
 ## Research Question
 
-How do employment outcomes and graduate salaries differ across universities and degree disciplines in Singapore?
+### How do employment outcomes and graduate salaries differ across universities and degree disciplines in Singapore?
 
 ## Project Overview
 
